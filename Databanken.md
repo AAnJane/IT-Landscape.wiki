@@ -1,5 +1,5 @@
-# Wat is MongoDB?
+# Inleiding- Wat is MongoDB?
 
-# Hoe opzet het?
+# Installatie - Hoe opzet het?
 
 # Hoe beheer het?
