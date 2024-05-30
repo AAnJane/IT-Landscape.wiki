@@ -1,11 +1,11 @@
-# Inleiding
+# 1 Inleiding
 This wiki will show all basical knowledge about Docker!
 
-# Installatie
+# 2 Installatie
 
 
-# Basiscommando's
+# 3 Basiscommando's
 
-# Dockerfile
+# 4 Dockerfile
 
-# Docker Compose
+# 5 Docker Compose
