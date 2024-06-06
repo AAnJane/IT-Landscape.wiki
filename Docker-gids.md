@@ -5,7 +5,7 @@ This wiki will show all basical knowledge about Docker!
 Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen.
 ## Wat is container?
 Containers zijn lichte, draagbare, en zelfvoorzienende units die alles bevatten wat nodig is om een stuk software te laten draaien: code, runtime, systeemtools, systeemlibraries en instellingen. 
-##Wat is image?
+## Wat is image?
 Image is een lichtgewicht, zelfstandig uitvoerbaar softwarepakket dat om een ​​geïsoleerd bestandssysteem uit te voeren. Dit omvat de code, runtime, systeemtools, systeemlibraries en instellingen. Een image kan worden gebruikt om één of meerdere containers te maken.
 ## Voordelen 
 * Portabiliteit
