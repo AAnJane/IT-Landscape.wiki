@@ -1,5 +1,5 @@
 # 1. Inleiding
-This wiki will show all basical knowledge about Docker!
+Deze wiki toont alle basiskennis over Docker!
 
 ## Wat is docker?
 Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen.
