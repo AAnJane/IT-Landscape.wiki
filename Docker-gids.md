@@ -12,7 +12,9 @@ Containers zijn lichte, draagbare, en zelfvoorzienende units die alles bevatten 
 * Snelheid
 
 # 2. Installatie
-
+1. Open Docker Desktop
+2. Typen in jouw command:
+`docker run -dp 80:80 docker/getting-started`
 
 # 3. Basiscommando's
 
