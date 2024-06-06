@@ -15,8 +15,6 @@ Containers zijn lichte, draagbare, en zelfvoorzienende units die alles bevatten 
 1. Open Docker Desktop
 2. Typen in jouw command:
 `docker run -dp 80:80 docker/getting-started`
-
-uitleg:
 * d: voer de container in de vrijstaande modus uit
 * p: wijs poort 80 van de host toe aan poort 80 in de container
 * docker/getting-started: image die je gebruikt
