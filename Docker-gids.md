@@ -7,6 +7,8 @@ Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitv
 Containers zijn lichte, draagbare, en zelfvoorzienende units die alles bevatten wat nodig is om een stuk software te laten draaien: code, runtime, systeemtools, systeemlibraries en instellingen. 
 ## Wat is image?
 Image is een lichtgewicht, zelfstandig uitvoerbaar softwarepakket dat om een ​​geïsoleerd bestandssysteem uit te voeren. Dit omvat de code, runtime, systeemtools, systeemlibraries en instellingen. Een image kan worden gebruikt om één of meerdere containers te maken.
+![image](https://github.com/AAnJane/IT-Landscape/assets/159787775/0096cc7c-4e15-4ecf-b001-0e7e03b18536)
+
 ## Voordelen 
 * Portabiliteit
 * Isolatie 
