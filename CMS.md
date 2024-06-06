@@ -17,6 +17,19 @@ register lukt:
 log in: 
 <img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/35e9d19a-f8df-4b1f-8881-140240859cfa" width=50% height=50%>
 
+voeg nieuw thema toe:
+<img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/32ae17db-9582-4493-accf-ca6e56cc9a24" width=50% height=50%>
+<img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/6fe59694-ea41-48a7-a9ac-8651ff24b62c" width=50% height=50%>
+install die tempelete je leuk vind:
+<img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/5d692074-a468-48fb-980e-d36626338a60" width=50% height=50%>
+daarna activeer je jouw favourite:
+<img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/8054fa6c-9474-4c5a-a4ad-017c4eb1ba28" width=50% height=50%>
+
+plugin - instal en activeer 
+<img src="https://github.com/AAnJane/IT-Landscape/assets/159787775/3e829ef7-7642-4903-a0b3-da04d4a02109" width=50% height=50%>
+
+
+
 
 
 
