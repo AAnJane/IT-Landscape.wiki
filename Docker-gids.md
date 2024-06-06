@@ -15,8 +15,11 @@ Containers zijn lichte, draagbare, en zelfvoorzienende units die alles bevatten 
 1. Open Docker Desktop
 2. Typen in jouw command:
 `docker run -dp 80:80 docker/getting-started`
+![image](https://github.com/AAnJane/IT-Landscape/assets/159787775/fcd05b66-c0f6-4354-ab14-ee94f6f5e2d0)
+
 
 # 3. Basiscommando's
+image
 
 # 4. Dockerfile
 
